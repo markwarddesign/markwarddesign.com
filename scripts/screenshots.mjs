@@ -23,10 +23,11 @@ const __dirname = dirname(fileURLToPath(import.meta.url));
 const OUT_DIR = join(__dirname, '..', 'public', 'screenshots');
 
 const TARGETS = [
+  { slug: 'suburban-cm', url: 'https://suburbancm.com/' },
   { slug: 'dustin-edwards-fine-art', url: 'https://dustinedwardsfineart.com/' },
   { slug: 'sculpting-time', url: 'https://sculpting-time.com/' },
   { slug: 'dealer-transparency', url: 'https://dealertransparency.com/' },
-  { slug: 'conley-auto', url: 'https://markwarddesign.github.io/conleyauto/' },
+  { slug: 'conley-auto', url: 'https://conleyauto.com/' },
   { slug: 'tbone-construction', url: 'https://markw1124.sg-host.com/' },
   { slug: 'heart-of-jerome', url: 'https://heartofjerome.com/' },
   { slug: 'miles', url: 'https://miles.dealertransparency.com/', wait: 'domcontentloaded' },

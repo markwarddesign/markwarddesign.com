@@ -231,6 +231,75 @@ export const APP_STUDIES = [
 
 export const SITE_STUDIES = [
   {
+    slug: 'suburban-cm',
+    type: 'websites',
+    kicker: 'Commercial construction',
+    title: 'Suburban Construction Management',
+    subtitle: 'A construction-management firm\'s public face — built to win commercial, industrial, and institutional work.',
+    role: 'Design & build',
+    client: 'Suburban Construction Management',
+    href: 'https://suburbancm.com/',
+    accentClass: 'text-accent',
+    tint: 'ink',
+    hireFor: 'Construction & CM firm sites · Project portfolios · Bid & lead funnels',
+    pitch:
+      'A construction manager and general contractor working commercial, industrial, and institutional projects needed a site that reads as credible to owners and developers — and turns the completed-project portfolio into the sales argument.',
+    metaDescription:
+      'Suburban Construction Management — a construction-management and general-contracting firm site built to convey credibility to project owners and turn a completed-project portfolio into new work.',
+    stats: [
+      { label: 'Focus', value: 'Commercial CM' },
+      { label: 'Built for', value: 'Owners & developers' },
+      { label: 'Type', value: 'Custom WordPress' },
+    ],
+    situation: {
+      heading: 'The situation',
+      body: [
+        'An owner or developer choosing a construction manager is betting a large budget on the firm delivering on time and to spec. Before they call, they spend time on the website deciding whether this firm looks like the safe, capable choice — and a generic template site quietly says "maybe not."',
+        'Suburban CM does concept-to-completion work — pre-construction, in-house architectural design, general contracting, and on-site supervision — across commercial, industrial, and institutional projects. The site had to carry all of that without feeling like a brochure.',
+      ],
+    },
+    approach: {
+      heading: 'What I built',
+      body: [
+        'A custom WordPress site organized around the work: a filterable project portfolio that lets owners see completed builds in their own sector, a clear breakdown of the full concept-to-completion service offering, and testimonials placed where a hesitant prospect needs the reassurance.',
+        'Beyond the sales side, the site does real operational work — a bidding path for subcontractors, a safety reporting portal, and a consultation-request flow that turns an interested owner into a scheduled conversation.',
+      ],
+    },
+    outcomes: {
+      heading: 'What it does',
+      body: [
+        'A site that does the credibility-building before the first call — so owners arrive already convinced Suburban CM can manage the whole project, and subs have a clear way to bid the work.',
+      ],
+    },
+    pages: [
+      {
+        name: 'Hero & positioning',
+        screenshotLabel: 'Suburban CM · Hero',
+        copy: '"Building Your Vision, Managing Every Detail" — the promise up front, backed by the concept-to-completion offering.',
+      },
+      {
+        name: 'Project portfolio',
+        screenshotLabel: 'Suburban CM · Projects',
+        copy: 'Completed builds filtered by sector, so an owner sees proof in their own category.',
+      },
+      {
+        name: 'Services & pre-construction',
+        screenshotLabel: 'Suburban CM · Services',
+        copy: 'Pre-construction, in-house design, general contracting, and supervision — the full delivery, laid out plainly.',
+      },
+      {
+        name: 'Request a consultation',
+        screenshotLabel: 'Suburban CM · Contact',
+        copy: 'One clear next step for owners, plus dedicated paths for subcontractor bids and safety reporting.',
+      },
+    ],
+    stack: ['WordPress', 'Custom theme', 'PHP'],
+    cta: {
+      heading: 'Construction, CM, or contracting firm?',
+      body: 'If your work is worth millions to your clients and your website looks like a $500 template, that gap is costing you jobs. This is the kind of build that closes it.',
+    },
+  },
+  {
     slug: 'heart-of-jerome',
     type: 'websites',
     kicker: 'Civic initiative · Community',
@@ -486,64 +555,71 @@ export const SITE_STUDIES = [
   {
     slug: 'conley-auto',
     type: 'websites',
-    kicker: 'Industry consulting',
+    kicker: 'Automotive marketing',
     title: 'Conley Auto',
-    subtitle: 'Forty years in the auto industry, finally on a website that earns the credibility.',
+    subtitle: 'A national automotive-marketing name, relaunched around two sharp, productized offers.',
     role: 'Design & build',
     client: 'Conley Auto',
-    href: 'https://markwarddesign.github.io/conleyauto/',
-    status: 'Pre-launch · conleyauto.com',
-    accentClass: 'text-warm',
-    tint: 'warm',
-    hireFor: 'Solo-expert sites · Consulting practices · Authority positioning',
+    href: 'https://conleyauto.com/',
+    accentClass: 'text-accent',
+    tint: 'ink',
+    hireFor: 'High-energy marketing sites · Productized-offer positioning · Lead conversion',
     pitch:
-      'A site for a forty-year auto-industry veteran moving into consulting. The job: convey "this person has seen it all" in the first thirty seconds — and make booking a conversation feel like the only logical next step.',
+      'Four decades as a national name in automotive marketing, evolved past "full-service ad agency" into two sharp offers — a 90-day billing program for radio and TV stations, and Mike Conley\'s consulting for dealers and media. Built to hit hard in the first screen and route each audience to the right door.',
     metaDescription:
-      'Conley Auto — a solo-expert consulting site that turns forty years of auto-industry experience into instantly legible credibility, with a clear path to a first call.',
+      'Conley Auto — a bold, video-led automotive-marketing site built around two productized offers: MoreAutoBilling for radio and TV stations, and Mike Conley Consulting for dealerships and media companies.',
     stats: [
-      { label: 'Focus', value: 'Auto-industry consulting' },
-      { label: 'Built for', value: 'Booking conversations' },
-      { label: 'Type', value: 'Static site' },
+      { label: 'Focus', value: 'Automotive marketing' },
+      { label: 'Built for', value: 'Booking calls' },
+      { label: 'Type', value: 'Custom build' },
     ],
     situation: {
       heading: 'The situation',
       body: [
-        'A veteran with forty years of auto-industry experience, stepping out on his own as a consultant. Decades of credibility, but no website to carry it — and no clear way for prospective clients to find the work or start a conversation.',
+        'The Conley name has been a national name in automotive marketing since 1982 — but the business had evolved past "full-service ad agency" into two sharp, productized offers. The old positioning didn\'t say that, and a prospect landing on the site couldn\'t tell which door was theirs.',
+        'It needed a site that hits hard in the first screen, separates the two audiences — radio and TV stations on one side, dealerships and media companies on the other — and routes each to the right offer without making anyone read a wall of text to find it.',
       ],
     },
     approach: {
       heading: 'What I built',
       body: [
-        'A focused, authority-led site that puts the forty-year track record front-and-center, breaks the consulting offer into language a dealer principal or operator actually uses, and gives every page a single, obvious next step: get on a call.',
+        'A bold, video-led marketing site with a red-and-black identity that matches the energy of the pitch. The hero leads with the four-decade credibility and the "now there\'s so much more" turn, then immediately forks the two audiences into their own tracks.',
+        'MoreAutoBilling — the 90-day program for radio and TV stations — gets a full breakdown: the ROI numbers, the weekly cadence, and the "guaranteed or you don\'t pay" promise, laid out so a station manager can see exactly what they\'re buying. Mike Conley Consulting gets its own clear path for dealers and media companies.',
+        'Every section drives to the same low-pressure next step: a short call. The guarantee is stated plainly, the pitch is confident without being pushy, and there\'s nothing between "interested" and "on the phone."',
       ],
     },
     outcomes: {
       heading: 'What it does',
       body: [
-        'A site that does the credibility-building work before the first conversation — so the calls that do happen are with operators who already know who they’re hiring.',
+        'A site that does the positioning work up front — a prospect knows within one screen which offer is theirs, and why a forty-year name is worth a five-minute call.',
       ],
     },
     pages: [
       {
         name: 'Hero & positioning',
         screenshotLabel: 'Conley Auto · Hero',
-        copy: 'Forty years of experience, said plainly. No buzzwords, no stock imagery.',
+        copy: 'A video-led hero — "now there\'s so much more" — with four decades of credibility and the two offers one tap away.',
       },
       {
-        name: 'Consulting offer',
-        screenshotLabel: 'Conley Auto · Services',
-        copy: 'What the engagement looks like, in language operators actually use.',
+        name: 'The two offers',
+        screenshotLabel: 'Conley Auto · Offers',
+        copy: 'MoreAutoBilling for stations, Mike Conley Consulting for dealers and media — each audience routed to its own track.',
       },
       {
-        name: 'Book a call',
+        name: 'MoreAutoBilling program',
+        screenshotLabel: 'Conley Auto · Program',
+        copy: 'The 90-day program in full: ROI numbers, the weekly cadence, and a "guaranteed or you don\'t pay" promise.',
+      },
+      {
+        name: 'Let’s talk',
         screenshotLabel: 'Conley Auto · Contact',
-        copy: 'One obvious next step on every page. No forms competing for attention.',
+        copy: 'Every section drives to one low-pressure next step — a five-minute call, no fancy pitch.',
       },
     ],
-    stack: ['Static site', 'Tailwind'],
+    stack: ['React', 'Tailwind', 'Vite'],
     cta: {
-      heading: 'Solo expert? Veteran going independent?',
-      body: 'If you’ve got decades of experience and need a website that says so without bragging, this is the kind of build that does.',
+      heading: 'Repositioning a legacy brand?',
+      body: 'If your business has evolved past what your website says — and you need a site that hits hard and routes the right prospect to the right offer — this is the kind of build that does it.',
     },
   },
   {
