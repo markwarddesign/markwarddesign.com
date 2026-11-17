@@ -87,7 +87,7 @@ export const APP_STUDIES = [
     kicker: 'Multi-tenant SaaS · Agriculture',
     title: 'CropAide',
     subtitle: 'A three-sided agricultural platform taken from zero to public beta.',
-    role: 'Co-founder & lead architect',
+    role: 'CTO & Principal Developer',
     client: 'CropAide',
     href: 'https://cropaide.com',
     accentClass: 'text-sage',

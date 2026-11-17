@@ -115,7 +115,7 @@ export default function About() {
             </Reveal>
             <Reveal as="div" delay={100} className="lg:col-span-7 space-y-5 text-ink-soft leading-relaxed text-lg">
               <p>
-                I’m Mark — Lead Developer at Third &amp; Grove, where I’ve shipped production
+                I’m Mark — Technical Engagement Lead at Elevate Digital. I’ve shipped production
                 systems for national brands and led teams of up to seven engineers. On the side,
                 I’ve co-founded three SaaS products (CropAide, MILES, ProjectAire), taking each
                 from a blank schema to paying customers.

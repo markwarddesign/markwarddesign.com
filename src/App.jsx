@@ -436,7 +436,7 @@ const Hero = ({ onCta, onWorkCta }) => (
           <Reveal as="div" delay={120} className="mt-10 max-w-xl">
             <RotatingLead />
             <p className="mt-5 text-lg leading-relaxed text-ink-soft">
-              I'm Mark Ward — Lead Developer at Third &amp; Grove and co-founder of three SaaS
+              I'm Mark Ward — Technical Engagement Lead at Elevate Digital and co-founder of three SaaS
               products (CropAide, MILES, ProjectAire). I know what matters in a build, and
               what's just noise.
             </p>
@@ -786,7 +786,7 @@ const Work = () => (
           accentClass="text-sage"
           index="W—03"
           title="CropAide"
-          role="Co-founder & lead architect"
+          role="CTO & Principal Developer"
           href="https://cropaide.com"
           description="A multi-tenant agricultural SaaS taken from zero to public beta. Designed row-level policy-based authorization for Grower/Advisor/Dealer hierarchies, decoupled media via Cloudflare R2 for infinite scalability, and integrated Stripe billing end-to-end."
           stats={[
@@ -873,8 +873,8 @@ const Philosophy = () => (
         </Reveal>
         <Reveal as="div" delay={100} className="grid md:grid-cols-2 gap-x-12 gap-y-6 text-ink-soft leading-relaxed max-w-3xl">
           <p>
-            As Lead Developer at Third &amp; Grove, I've shipped production systems for national
-            brands — and on the side I've co-founded three SaaS products (CropAide, MILES,
+            I'm Technical Engagement Lead at Elevate Digital, and I've shipped production
+            systems for national brands — and on the side I've co-founded three SaaS products (CropAide, MILES,
             ProjectAire), taking each from concept to production.
           </p>
           <p>
@@ -885,7 +885,7 @@ const Philosophy = () => (
         </Reveal>
         <Reveal as="ul" delay={180} className="grid grid-cols-2 md:grid-cols-3 gap-x-8 gap-y-3 max-w-3xl pt-4 border-t border-ink-900/15">
           {[
-            'Lead Developer · Third & Grove',
+            'Technical Engagement Lead · Elevate Digital',
             'Co-founder · 3 SaaS products',
             'CI/CD & automated tests',
             'Multi-tenant SaaS architecture',
