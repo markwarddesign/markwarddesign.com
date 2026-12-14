@@ -45,7 +45,7 @@ const DONT = [
 const CREDENTIALS = [
   { value: '15+', label: 'Years shipping production' },
   { value: '150+', label: 'Websites built' },
-  { value: '3', label: 'SaaS products co-founded' },
+  { value: '2', label: 'SaaS products co-founded' },
   { value: '2011', label: 'Remote since' },
 ];
 
@@ -68,7 +68,7 @@ export default function About() {
     document.title = 'About — Mark Ward';
     const meta = document.querySelector('meta[name="description"]');
     const prevMeta = meta?.getAttribute('content');
-    if (meta) meta.setAttribute('content', 'Who Mark Ward is and how he works — 15+ years of production engineering, three co-founded SaaS products, and a process built around your business, not his.');
+    if (meta) meta.setAttribute('content', 'Who Mark Ward is and how he works — 15+ years of production engineering, two co-founded SaaS products, and a process built around your business, not his.');
     return () => {
       document.title = prev;
       if (meta && prevMeta != null) meta.setAttribute('content', prevMeta);
@@ -117,7 +117,7 @@ export default function About() {
               <p>
                 I’m Mark — Technical Engagement Lead at Elevate Digital. I’ve shipped production
                 systems for national brands and led teams of up to seven engineers. On the side,
-                I’ve co-founded three SaaS products (CropAide, MILES, ProjectAire), taking each
+                I’ve co-founded two SaaS products (MILES, ProjectAire), taking each
                 from a blank schema to paying customers.
               </p>
               <p>

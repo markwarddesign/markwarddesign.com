@@ -436,8 +436,8 @@ const Hero = ({ onCta, onWorkCta }) => (
           <Reveal as="div" delay={120} className="mt-10 max-w-xl">
             <RotatingLead />
             <p className="mt-5 text-lg leading-relaxed text-ink-soft">
-              I'm Mark Ward — Technical Engagement Lead at Elevate Digital and co-founder of three SaaS
-              products (CropAide, MILES, ProjectAire). I know what matters in a build, and
+              I'm Mark Ward — Technical Engagement Lead at Elevate Digital and co-founder of two SaaS
+              products (MILES, ProjectAire). I know what matters in a build, and
               what's just noise.
             </p>
           </Reveal>
@@ -458,7 +458,7 @@ const Hero = ({ onCta, onWorkCta }) => (
             </div>
             <div>
               <div className="font-mono text-[10px] uppercase tracking-[0.2em] text-ink-quiet mb-1">Co-founded</div>
-              <div className="text-ink-900 font-medium">3 SaaS products</div>
+              <div className="text-ink-900 font-medium">2 SaaS products</div>
             </div>
           </div>
         </Reveal>
@@ -783,23 +783,8 @@ const Work = () => (
           stack={['Laravel 12', 'React 18', 'TypeScript', 'Zustand', 'MySQL', 'Laravel Cloud']}
         />
         <WorkRow
-          accentClass="text-sage"
-          index="W—03"
-          title="CropAide"
-          role="CTO & Principal Developer"
-          href="https://cropaide.com"
-          description="A multi-tenant agricultural SaaS taken from zero to public beta. Designed row-level policy-based authorization for Grower/Advisor/Dealer hierarchies, decoupled media via Cloudflare R2 for infinite scalability, and integrated Stripe billing end-to-end."
-          stats={[
-            { label: 'Tenant isolation', value: '100%' },
-            { label: 'Permission tiers', value: '3' },
-            { label: 'Media', value: 'CDN-offloaded' },
-            { label: 'Status', value: 'Public beta' },
-          ]}
-          stack={['Laravel 11', 'PHP 8.2', 'MySQL', 'Cloudflare', 'Stripe']}
-        />
-        <WorkRow
           accentClass="text-accent"
-          index="W—04"
+          index="W—03"
           title="ProjectAire"
           role="Co-founder & lead engineer"
           href="https://projectaire.app"
@@ -874,7 +859,7 @@ const Philosophy = () => (
         <Reveal as="div" delay={100} className="grid md:grid-cols-2 gap-x-12 gap-y-6 text-ink-soft leading-relaxed max-w-3xl">
           <p>
             I'm Technical Engagement Lead at Elevate Digital, and I've shipped production
-            systems for national brands — and on the side I've co-founded three SaaS products (CropAide, MILES,
+            systems for national brands — and on the side I've co-founded two SaaS products (MILES,
             ProjectAire), taking each from concept to production.
           </p>
           <p>
@@ -886,7 +871,7 @@ const Philosophy = () => (
         <Reveal as="ul" delay={180} className="grid grid-cols-2 md:grid-cols-3 gap-x-8 gap-y-3 max-w-3xl pt-4 border-t border-ink-900/15">
           {[
             'Technical Engagement Lead · Elevate Digital',
-            'Co-founder · 3 SaaS products',
+            'Co-founder · 2 SaaS products',
             'CI/CD & automated tests',
             'Multi-tenant SaaS architecture',
             'Real-time WebSocket systems',
@@ -1602,7 +1587,7 @@ const AboutTeaser = () => (
           <em className="italic font-normal text-accent"> like they’re my own.</em>
         </Reveal>
         <Reveal as="p" delay={140} className="text-lg text-ink-soft leading-relaxed max-w-2xl">
-          Fifteen years of production work. Three co-founded SaaS products. Senior judgment on
+          Fifteen years of production work. Two co-founded SaaS products. Senior judgment on
           every hour you pay for — because the work I take on is the work I’d want done right
           if it were my own company.
         </Reveal>

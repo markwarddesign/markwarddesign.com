@@ -75,7 +75,7 @@ export default function Work() {
     document.title = 'Work — Mark Ward';
     const meta = document.querySelector('meta[name="description"]');
     const prevMeta = meta?.getAttribute('content');
-    if (meta) meta.setAttribute('content', 'Selected work by Mark Ward — three co-founded SaaS products and a curated set of client websites. Each one shipped to paying customers.');
+    if (meta) meta.setAttribute('content', 'Selected work by Mark Ward — two co-founded SaaS products and a curated set of client websites. Each one shipped to paying customers.');
     return () => {
       document.title = prev;
       if (meta && prevMeta != null) meta.setAttribute('content', prevMeta);
